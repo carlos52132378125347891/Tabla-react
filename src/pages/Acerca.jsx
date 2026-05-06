@@ -1,10 +1,16 @@
+import { useAlumnoContext } from "../context/AlumnoContext";
+
 function Acerca() {
+
+  const { alumno } = useAlumnoContext();
   return (
     <div>
       <h1>Acerca de mí</h1>
 
-      <p><strong>Nombre:</strong> Osuna Osuna Carlos Eduardo</p>
-      <p><strong>Carrera:</strong> Licenciatura en informatica</p>
+      <p><strong>Nombre:</strong> {alumno.nombre}</p>
+      <p><strong>Carrera:</strong> {alumno.carrera}</p>
+      <p><strong>Grupo:</strong> {alumno.grupo}</p>
+      <p><strong>Semestre:</strong> {alumno.semestre}</p>
 
       <p>
         Soy estudiante de licenciatura en informatica

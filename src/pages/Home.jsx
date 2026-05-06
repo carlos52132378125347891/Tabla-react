@@ -11,6 +11,7 @@ import TableContainer from '@mui/material/TableContainer';
 import TableHead from '@mui/material/TableHead';
 import TableRow from '@mui/material/TableRow';
 import Paper from '@mui/material/Paper';
+import PerfilResumen from "../components/PerfilResumen";
 
 function createData(firstName, lastName, age) {
   return { firstName, lastName, age };
@@ -200,6 +201,7 @@ function Tablas() {
   return (
     <div>
       <h1>Contenido principal</h1>
+      <PerfilResumen />
       <CreateTabla />
     </div>
   );
